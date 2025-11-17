@@ -1,6 +1,6 @@
 #!/bin/bash
 
-ctf_name=web-clever_bypass
+ctf_name=web-hajimi_miss_you
 
 registry_url=harbor.elsworld.cn:8443
 image_name=${registry_url}/ctf/${ctf_name}
