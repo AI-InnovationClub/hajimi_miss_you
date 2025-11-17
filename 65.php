@@ -313,6 +313,7 @@
             <h3>🎯 调查完成</h3>
             <p>入侵者身份已确认，证据收集完毕</p>
             <div class="flag">后续:end.php</div>
+            <a class="back-link" href="end.php">点此前往</a>
             <p class="hint">你成功找到了入侵者的证据</p>
         </div>
         
