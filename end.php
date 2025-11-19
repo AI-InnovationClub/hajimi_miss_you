@@ -289,7 +289,7 @@
                         p.style.opacity = '1';
                         p.innerHTML = originalHTML;
                         
-                        // 如果是代码块，直接显示
+                        // dlc->only.php
                         if (p.classList.contains('code-block')) {
                             return;
                         }
